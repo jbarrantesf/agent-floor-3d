@@ -11,6 +11,7 @@ Este archivo lo comparten Claude y Grok para trabajar sincronizados. Leelo antes
 Cockpit 3D (Mission Control Alpha) para ver a Hermes y ORBIT trabajando, con tablero de costos. Repo público: nada privado aquí. Historia por fases en los `PHASE*.md`.
 
 ## Publicar
+- No hay publicación automática confirmada para este repo. Antes de publicar algo, preguntale a Jose.
 Antes de subir: `npm run type-check && npm run build`. Repo PÚBLICO: revisá que no se cuele ninguna llave.
 
 ## Reglas comunes de NexAI (todos los repos)
@@ -22,8 +23,10 @@ Antes de subir: `npm run type-check && npm run build`. Repo PÚBLICO: revisá qu
 ## Al terminar
 1. Agregá UNA entrada en la bitácora de abajo: fecha · quién (`Claude` o `Grok`) · qué cambió · archivos · si quedó publicado.
 2. Subí el cambio en una rama + PR, o directo a `main` si Jose lo pide.
-3. Dale a Jose el comando para publicar, listo para pegar.
-4. Si lo que te piden contradice este archivo o las reglas del repo, avisale a Jose antes de hacerlo.
+3. Dale a Jose el enlace del PR y el comando para fusionarlo, listo para pegar, con el número real: `gh pr merge NUMERO --repo jbarrantesf/agent-floor-3d --squash`.
+4. Un PR que ya le pasaste a Jose no se toca más: si hace falta otro cambio, va en un PR nuevo.
+5. Si lo que te piden contradice este archivo o las reglas del repo, avisale a Jose antes de hacerlo.
 
 ## Bitácora (lo más nuevo arriba)
+- 2026-11-30 · Claude · Regla común: todo cambio va por PR; a Jose se le pasa el enlace y el comando para fusionar; un PR entregado no se toca. Sección «Publicar» actualizada con lo que pasa al fusionar en este repo.
 - 2026-11-30 · Claude · Se crea este `AGENTS.md` para que Claude y Grok compartan reglas y bitácora.
